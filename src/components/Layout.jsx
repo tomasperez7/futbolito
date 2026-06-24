@@ -13,7 +13,6 @@ export default function Layout() {
             </span>
             <span>
               {siteConfig.name}
-              <small>Pizarra Táctica</small>
             </span>
           </NavLink>
 
