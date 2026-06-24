@@ -426,6 +426,21 @@ img {
   gap: 10px;
 }
 
+.newsletter-message {
+  grid-column: 1 / -1;
+  margin: 0;
+  color: #cbd5e1;
+  font-weight: 700;
+}
+
+.newsletter-message.success {
+  color: #b9f6ca;
+}
+
+.newsletter-message.error {
+  color: #fecaca;
+}
+
 .newsletter-form input,
 .search-input {
   width: 100%;
