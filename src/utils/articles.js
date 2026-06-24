@@ -40,6 +40,7 @@ export const articles = Object.entries(articleFiles)
       pdfPath: data.pdfPath || '',
       pdfPagePath: data.pdfPagePath || '',
       pdfPageCount: Number(data.pdfPageCount || 0),
+      pdfPagePad: Number(data.pdfPagePad || 0),
       featured: data.featured === 'true',
       content,
     }

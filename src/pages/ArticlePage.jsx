@@ -26,7 +26,7 @@ export default function ArticlePage() {
 
     return Array.from({ length: article.pdfPageCount }, (_, index) => ({
       number: index + 1,
-      src: `${article.pdfPagePath}-${index + 1}.png`,
+      src: `${article.pdfPagePath}-${String(index + 1).padStart(article.pdfPagePad || 1, '0')}.png`,
     }))
   }, [article])
 
